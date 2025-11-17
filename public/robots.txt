@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://babyaura.com/sitemap.xml
